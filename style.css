@@ -26,6 +26,7 @@ table, th, td {
 }
 th {
   background-color: #1f4889;
+
 }
 hr {
     height:2px;border-width:0;color:gray;background-color:gray
@@ -37,4 +38,7 @@ hr {
 }
 #rechts {
     float: right;
+}
+table {
+    width: 100%;
 }
