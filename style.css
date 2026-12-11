@@ -30,3 +30,8 @@ th {
 hr {
     height:2px;border-width:0;color:gray;background-color:gray
 }
+#tekst {
+    color: darkblue;
+    font-family: serif;
+
+}
