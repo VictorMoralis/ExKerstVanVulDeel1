@@ -16,3 +16,6 @@ header {
     justify-content: center;
     align-items: center;
 }
+#achtergrond {
+    background-image: url("afbeeldingen-kerstexamen/banner.jpg");
+}
