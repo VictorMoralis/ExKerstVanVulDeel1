@@ -18,4 +18,5 @@ header {
 }
 #achtergrond {
     background-image: url("afbeeldingen-kerstexamen/banner.jpg");
+    background-position: center;
 }
