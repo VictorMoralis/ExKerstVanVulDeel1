@@ -20,3 +20,7 @@ header {
     background-image: url("afbeeldingen-kerstexamen/banner.jpg");
     background-position: center;
 }
+table, th, td {
+			border: 1px solid black;
+			border-collapse: collapse;
+		}
