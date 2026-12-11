@@ -23,4 +23,7 @@ header {
 table, th, td {
 			border: 1px solid black;
 			border-collapse: collapse;
-		}
+}
+th {
+  background-color: #1f4889;
+}
